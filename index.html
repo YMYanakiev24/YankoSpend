@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YankoSpend</title>
+<meta name="description" content="Tap what you bought. See where your money goes.">
+<meta name="theme-color" content="#CDBBFF">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="YankoSpend">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1>YankoSpend</h1>
+  <button class="round" data-act="settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9" /><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button>
+</header>
+<main id="view"><noscript>YankoSpend needs JavaScript turned on.</noscript></main>
+<nav class="tabs" aria-label="Main">
+  <button data-tab="machine">Buy</button>
+  <button data-tab="stats">Stats</button>
+  <button data-tab="history">History</button>
+</nav>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
